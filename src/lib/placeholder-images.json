@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-game",
+      "description": "Epic sci-fi landscape",
+      "imageUrl": "https://picsum.photos/seed/kavisith-hero/1200/600",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "game-1",
+      "description": "Action RPG cover",
+      "imageUrl": "https://picsum.photos/seed/kavisith-game1/600/400",
+      "imageHint": "warrior dragon"
+    },
+    {
+      "id": "game-2",
+      "description": "Space explorer cover",
+      "imageUrl": "https://picsum.photos/seed/kavisith-game2/600/400",
+      "imageHint": "spaceship galaxy"
+    },
+    {
+      "id": "game-3",
+      "description": "Mystery puzzle cover",
+      "imageUrl": "https://picsum.photos/seed/kavisith-game3/600/400",
+      "imageHint": "ancient ruins"
+    },
+    {
+      "id": "game-4",
+      "description": "Racing simulator cover",
+      "imageUrl": "https://picsum.photos/seed/kavisith-game4/600/400",
+      "imageHint": "sports car"
+    },
+    {
+      "id": "game-5",
+      "description": "Cyberpunk stealth cover",
+      "imageUrl": "https://picsum.photos/seed/kavisith-game5/600/400",
+      "imageHint": "neon cyborg"
+    },
+    {
+      "id": "news-1",
+      "description": "Tournament event",
+      "imageUrl": "https://picsum.photos/seed/kavisith-news1/400/250",
+      "imageHint": "esports arena"
+    },
+    {
+      "id": "news-2",
+      "description": "Patch notes update",
+      "imageUrl": "https://picsum.photos/seed/kavisith-news2/400/250",
+      "imageHint": "code digital"
+    }
+  ]
 }
