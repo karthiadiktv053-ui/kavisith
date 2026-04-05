@@ -37,14 +37,7 @@ Focus on highlighting its unique selling points and overall appeal.
 Game Title: {{{gameTitle}}}
 Genre: {{{gameGenre}}}
 Platforms: {{{gamePlatform}}}
-Summary: {{{gameSummary}}}
-
-Generate an engaging and concise game description in JSON format, matching the following schema:
-
-```json
-{{{json output.schema}}}
-```
-`,
+Summary: {{{gameSummary}}}`,
 });
 
 const generateGameDescriptionFlow = ai.defineFlow(
